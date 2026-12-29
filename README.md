@@ -83,3 +83,5 @@ Na página inicial, o reconhecimento e o conhecimento que ele compartilha nas re
 ---
 
 Prints de dezembro de 2026. Textos, fotos, vídeos e marcas pertencem ao escritório do Dr. Francis Rayner e estão aqui só para apresentação.
+
+Desenvolvido por [João Paula](https://github.com/joaopeccanha18) na [OverHorizon](https://github.com/OverHorizonPT).
